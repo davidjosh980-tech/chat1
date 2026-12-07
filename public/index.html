@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Calling</title>
+</head>
+
+<body>
+
+    <h2>My Calling App</h2>
+
+    <p id="status">Connecting...</p>
+
+    <input id="receiver" placeholder="Who do you want to call?">
+
+    <button id="call">Call</button>
+
+    <button id="end">End Call</button>
+
+    <audio id="remoteAudio" autoplay></audio>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="call.js"></script>
+
+</body>
+</html>
